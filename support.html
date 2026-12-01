@@ -1,86 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Auto Scroll: Safari Reader</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Auto Scroll Reader</title>
+  <meta name="description" content="Setup guide, keyboard shortcuts, and support for Auto Scroll Reader on Mac, iPhone, and iPad Safari." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/auto-scroll-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Auto Scroll: Safari Reader icon" class="brand-img">
-        <span>Auto Scroll: Safari Reader</span>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Auto Scroll Reader icon" />
+        <span>Auto Scroll Reader</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="./">Home</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Auto Scroll: Safari Reader — Support &amp; Setup</h1>
-      <p>Follow the quick guide below to enable <strong>Auto Scroll: Safari Reader</strong> in Safari on Mac, iPhone, or iPad, or reach out anytime through our support tracker.</p>
+  <main class="prose" id="install">
+    <h1>Support &amp; Safari Setup</h1>
+    <p>Follow the quick steps below to enable <strong>Auto Scroll Reader</strong> in Safari on Mac, iPhone, or iPad, use the live Chord Transposer, or open the native Teleprompter Studio.</p>
 
-      <h2>Enable in Safari on Mac</h2>
-      <ol>
-        <li>Open <strong>Auto Scroll Reader</strong> from Applications and open the <strong>Safari Setup</strong> tab.</li>
-        <li>Click <strong>Open Safari Extension Settings</strong> and check the box next to <strong>Auto Scroll: Safari Reader</strong>.</li>
-        <li>Allow website access so Auto Scroll can glide articles smoothly, display the draggable floating pill, and remember your preferred speed per domain.</li>
-      </ol>
+    <h2>Enable in Safari on Mac</h2>
+    <ol>
+      <li>Open <strong>Auto Scroll Reader</strong> from your Applications folder and select the <strong>Safari Setup</strong> tab.</li>
+      <li>Click <strong>Open Safari Extension Settings</strong> and enable <strong>Auto Scroll Reader</strong>.</li>
+      <li>Allow website access so Auto Scroll Reader can smoothly scroll articles, show the floating bar, and remember your speed per domain.</li>
+    </ol>
 
-      <h2>Enable in Safari on iPhone &amp; iPad</h2>
-      <ol>
-        <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
-        <li>Tap <strong>Auto Scroll: Safari Reader</strong> and switch <strong>Allow Extension</strong> ON.</li>
-        <li>Under Permissions, choose <strong>Allow</strong> for All Websites (or specific reading sites you visit).</li>
-        <li>In Safari, tap the Extensions icon in the address bar anytime to start scrolling, adjust speed, or switch between Slow, Read, Chords, and Fast presets.</li>
-      </ol>
+    <h2>Enable in Safari on iPhone &amp; iPad</h2>
+    <ol>
+      <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
+      <li>Tap <strong>Auto Scroll Reader</strong> and switch <strong>Allow Extension</strong> ON.</li>
+      <li>Set website permissions to <strong>Allow</strong>, then tap the Extensions button in Safari's address bar anytime to open the 3-tab Scroller, Prompter, and Sites controls.</li>
+    </ol>
 
-      <h2>Keyboard Shortcuts (macOS Safari)</h2>
-      <ul>
-        <li><strong>Option + Shift + S</strong> — Start or pause smooth auto-scroll on the active Safari tab.</li>
-        <li><strong>Space</strong> — Pause or resume while auto-scroll is active.</li>
-        <li><strong>[</strong> / <strong>]</strong> — Decrease or increase scroll speed smoothly on the fly.</li>
-      </ul>
+    <h2>Keyboard Shortcuts &amp; Context Menu (Mac Safari)</h2>
+    <ul>
+      <li><strong>Option + Shift + S</strong> — Start or pause smooth auto-scroll on the active Safari tab.</li>
+      <li><strong>Space</strong> — Pause or resume while auto-scroll is active.</li>
+      <li><strong>[</strong> / <strong>]</strong> — Decrease or increase scroll speed smoothly on the fly.</li>
+      <li><strong>Right-Click Menu</strong> — Choose <em>Toggle Auto Scroll on Page</em> or <em>Send Selection to Teleprompter Studio</em> directly from any webpage.</li>
+    </ul>
 
-      <h2>Frequently Asked Questions</h2>
-      <h3>Why doesn’t Auto Scroll stall on ultra-slow reading speeds?</h3>
-      <p>Standard web scrollers truncate fractional pixel steps to zero on slow speeds. Auto Scroll: Safari Reader accumulates sub-pixel deltas in a 60fps floating-point buffer and scrolls exact whole pixels cleanly—from 5 px/s (40 WPM) up to 450 px/s.</p>
+    <h2>Frequently Asked Questions</h2>
+    <h3>How do Smooth Ease-In / Ease-Out Ramps work?</h3>
+    <p>When enabled in the Scroller tab, Auto Scroll Reader applies a gentle cubic acceleration curve on start, stop, and speed changes so text never jerks.</p>
 
-      <h3>Does it work on chord charts, recipes, and web reader panes?</h3>
-      <p>Yes. The built-in Smart Scroll Container Finder detects whether a site scrolls the main document or an inner reader pane so scrolling works seamlessly across long articles, novels, recipes, and music sites.</p>
+    <h3>How do I transpose guitar chords?</h3>
+    <p>Open the <strong>Prompter</strong> tab in Safari or the <strong>Teleprompter</strong> tab in the native Companion App and tap <strong>−1</strong> or <strong>+1</strong> semitone (−6 to +6). Tap <strong>Reset Key</strong> anytime to return to 0 st.</p>
 
-      <h3>How do I use Horizontal Mirror Mode in the Teleprompter?</h3>
-      <p>Open the native <strong>Auto Scroll Reader</strong> companion app, choose any built-in or imported script in <strong>Hands-Free Teleprompter</strong>, toggle <strong>Mirror</strong> on, and tap <strong>Start (3-2-1)</strong>.</p>
-
-      <h3>How do I send a Safari article straight to the Teleprompter app?</h3>
-      <p>Open the <strong>Auto Scroll: Safari Reader</strong> popup on any article or story and tap <strong>Send Page to Teleprompter App</strong>. Clean readable text and your matched WPM speed open immediately inside the native <strong>Hands-Free Teleprompter</strong>.</p>
-
-      <h3>How does Resume Where You Left Off work?</h3>
-      <p>Auto Scroll saves your scroll offset per URL strictly inside Safari’s local storage. When you reopen a long story, chapter, or recipe, tap <strong>Resume Where You Left Off</strong> in the floating pill or popup to jump right back to your spot.</p>
-
-      <h3>Does Auto Scroll collect any browsing data?</h3>
-      <p>No. Every scroll engine tick, per-site speed profile, and local teleprompter script stays 100% on your Apple device with zero external servers or analytics.</p>
-
-      <h2>Contact Support</h2>
-      <p>Have a question, bug report, or feature suggestion? Open a ticket on our official support page:<br>
-      <a href="https://github.com/geometry-dash-4all/auto-scroll-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
-    </div>
+    <h2>Contact Support</h2>
+    <p>Have a question, bug report, or feature suggestion? Submit a ticket on our official support tracker:<br />
+    <a href="https://github.com/geometry-dash-4all/auto-scroll-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Auto Scroll: Safari Reader</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Auto Scroll Reader. All rights reserved.</div>
+    </footer>
+  </div>
 </body>
 </html>

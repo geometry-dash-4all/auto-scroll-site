@@ -1,99 +1,326 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auto Scroll: Safari Reader — Hands-Free Smooth Scroller &amp; Teleprompter</title>
-  <meta name="description" content="Read long articles, fanfiction, recipes, sheet music, and guitar chords hands-free in Safari with ultra-smooth 60fps sub-pixel auto-scroll, per-site speeds, and a native teleprompter.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auto Scroll Reader — Smooth Safari Scroller, Chord Transposer &amp; Teleprompter</title>
+  <meta name="description" content="Hands-free 60fps sub-pixel auto-scroll built natively for Safari on Mac, iPhone, and iPad. Features smooth ease-in/out velocity ramp, live guitar chord transposer (-6 to +6), per-site speeds, and a SwiftUI Teleprompter Studio." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/auto-scroll-site/" />
+  <meta property="og:title" content="Auto Scroll Reader — Smooth Safari Scroller &amp; Teleprompter" />
+  <meta property="og:description" content="60fps sub-pixel auto-scroll with ease-in/out ramp, guitar chord transposer (-6 to +6), per-site speed profiles, and native Teleprompter Studio for Mac, iPhone &amp; iPad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/auto-scroll-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/auto-scroll-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Auto Scroll Reader — Smooth Safari Scroller &amp; Teleprompter" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/auto-scroll-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Auto Scroll Reader",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "1.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/auto-scroll-site/",
+    "image": "https://geometry-dash-4all.github.io/auto-scroll-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native SwiftUI Teleprompter Studio featuring 60fps sub-pixel auto-scroll, smooth ease-in/out velocity ramp, live guitar chord transposition, and per-site speed profiles."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why doesn't Auto Scroll Reader stall at slow speeds like 10 px/s?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Standard scripts round fractional pixel deltas down to zero. Auto Scroll Reader buffers fractional movement in a 60fps float accumulator and ramps speed smoothly with cubic ease-in and ease-out."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Auto Scroll Reader collect browsing data or require an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Everything runs 100% locally on your Mac, iPhone, or iPad with zero tracking, zero analytics, and zero external servers."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Auto Scroll: Safari Reader icon" class="brand-img">
-        <span>Auto Scroll: Safari Reader</span>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Auto Scroll Reader icon" />
+        <span>Auto Scroll Reader</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#companion">Companion App</a>
+        <a href="#features">Features</a>
+        <a href="#pacer-chord-tool">Pacer &amp; Chords</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="badge">Universal for Mac, iPhone &amp; iPad Safari • $2.99 One-Time</span>
-        <h1>Hands-free smooth auto-scroll built natively for Safari.</h1>
-        <p class="lead"><strong>Auto Scroll: Safari Reader</strong> glides smoothly through long articles, novels, fanfiction, kitchen recipes, sheet music, and guitar chords using a 60fps sub-pixel engine that never stalls on ultra-slow speeds—plus a complete native SwiftUI teleprompter app. <strong>100% on-device.</strong></p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="support.html">Safari Setup Guide</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+      <div class="pill">Safari Web Extension • Mac, iPhone &amp; iPad • v1.2.0</div>
+      <h1>Hands-Free Smooth Auto-Scroll Built Natively for Safari</h1>
+      <p class="lead">
+        Glide through long articles, stories, kitchen recipes, sheet music, and guitar chord charts at your exact reading rhythm — with smooth ease-in/out ramping, a live chord transposer, and a native Teleprompter Studio.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Safari Setup Guide</a>
+        <a class="btn secondary" href="#pacer-chord-tool">Try Live Pacer &amp; Chord Demo</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Lifetime Purchase</span>
+        <span>✓ Zero Accounts Required</span>
+      </div>
+    </section>
+
+    <!-- 3-Column Real UI & Device Showcase -->
+    <section class="showcase-grid">
+      <figure class="card showcase-card">
+        <img src="assets/preview-1.jpg" alt="Auto Scroll Reader 3-Tab Safari Extension Scroller and Floating Overlay Bar" loading="lazy" />
+        <figcaption>Safari Scroller: 60fps Sub-Pixel Pace, Smooth Ease-In/Out &amp; Floating Bar</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-2.jpg" alt="Auto Scroll Reader Prompter Tab with Guitar Chord Transposer and Saved Site Speeds" loading="lazy" />
+        <figcaption>Prompter &amp; Sites: Live Chord Transposer (−6 to +6) &amp; Saved Domain Profiles</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-3.jpg" alt="Auto Scroll Reader Native SwiftUI Companion App on iPhone and iPad" loading="lazy" />
+        <figcaption>Native SwiftUI Teleprompter Studio on Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Six Reader Superpowers Built for Safari</h2>
+      <p>Designed with calm tactile precision — running privately on your Mac, iPhone, and iPad without a single external server.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>60fps Sub-Pixel &amp; Ease-In/Out</h3>
+        <p>Carries fractional pixel motion smoothly from 10 to 400 px/s without ever stalling, paired with gentle ease-in and ease-out acceleration ramps.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎸</div>
+        <h3>Guitar Chord Transposer</h3>
+        <p>Shift chord sheets from −6 to +6 semitones in real time while preserving lyric alignment — synced directly between Safari and the Native Teleprompter Studio.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎬</div>
+        <h3>Teleprompter &amp; Mirror Mode</h3>
+        <p>Flip pages horizontally for reflection glass rigs, or tap once to hand off extracted article text and WPM pace to the native SwiftUI Teleprompter Studio.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">✋</div>
+        <h3>Touch, Wheel &amp; Tab-Switch Guard</h3>
+        <p>Yields immediately when your finger touches the screen or you flick the wheel, pauses on tab switch, and resumes cleanly after your chosen idle delay.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Per-Site Speed &amp; Resume Spot</h3>
+        <p>Save dedicated speeds per website domain, jump back to your exact saved scroll spot on long chapters, and detect Next-Chapter links at page bottom.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔒</div>
+        <h3>100% On-Device &amp; One-Time</h3>
+        <p>Zero accounts, zero analytics, zero subscriptions. Includes both the 3-tab Safari Web Extension and native SwiftUI Companion App across Mac, iPhone &amp; iPad.</p>
+      </article>
+    </section>
+
+    <!-- Interactive WPM Reading Pacer & Guitar Chord Transposer Demo -->
+    <section id="pacer-chord-tool" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Interactive WPM Reading Pacer &amp; Guitar Chord Transposer</h2>
+          <p style="margin:0;color:var(--muted);">Test your reading pace in pixels/second and transpose guitar chords live — powered by the exact same logic inside Auto Scroll Reader.</p>
+        </div>
+      </div>
+
+      <div class="tool-split">
+        <!-- Pane 1: WPM Reading Pacer -->
+        <div class="tool-pane">
+          <div class="tool-row">
+            <h3>WPM Reading Pacer</h3>
+            <div class="preset-strip" role="group" aria-label="Speed presets">
+              <button type="button" class="preset-pill" data-speed="18">Slow</button>
+              <button type="button" class="preset-pill active" data-speed="35">Read</button>
+              <button type="button" class="preset-pill" data-speed="180">Skim</button>
+            </div>
+          </div>
+          <div class="tool-field">
+            <label for="demoSpeed">Scroll Speed (<span id="demoSpeedLabel">35 px/s</span>)</label>
+            <input id="demoSpeed" type="range" min="10" max="400" step="1" value="35" />
+          </div>
+          <div class="tool-field">
+            <label for="demoWords">Article Length (Words)</label>
+            <input id="demoWords" type="number" min="50" max="20000" step="50" value="1500" />
+          </div>
+          <div class="tool-out" id="demoPacerOut">
+            <strong>35 px/s</strong> ≈ <span class="tone-accent">~280 WPM</span><br />
+            1,500-word article finishes in <span class="tone-good">5m 21s</span> hands-free.
+          </div>
+        </div>
+
+        <!-- Pane 2: Guitar Chord Transposer -->
+        <div class="tool-pane">
+          <div class="tool-row">
+            <h3>Guitar Chord Transposer</h3>
+            <div class="preset-strip">
+              <button type="button" class="preset-pill" id="demoShiftDown">−1</button>
+              <button type="button" class="preset-pill active" id="demoShiftReset">0 st</button>
+              <button type="button" class="preset-pill" id="demoShiftUp">+1</button>
+            </div>
+          </div>
+          <div class="tool-field">
+            <label for="demoChordInput">Chord &amp; Lyric Sheet</label>
+            <textarea id="demoChordInput">G          Em7        Cadd9      D
+Silver mist across the harbor line,
+Cadd9                   G
+Take it slow along the cedar pier.</textarea>
+          </div>
+          <div class="chord-output" id="demoChordOutput"></div>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <h2>Engineered for effortless, stall-free Safari reading</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>60fps Sub-Pixel Engine</h3>
-            <p>Accumulates fractional pixel deltas cleanly so ultra-slow speeds from 5 px/s (40 WPM) up to 450 px/s advance without ever stalling or stuttering.</p>
-          </article>
-          <article class="card">
-            <h3>Smart Container Finder</h3>
-            <p>Automatically detects full webpages and inner scrollable reader panes (docs, story apps, chord sites) so auto-scroll works everywhere.</p>
-          </article>
-          <article class="card">
-            <h3>iOS Touch &amp; Momentum Guard</h3>
-            <p>Pauses instantly on touch gestures, wheel, text selection, or pill hover—waiting for iOS inertial momentum to settle before resuming smoothly.</p>
-          </article>
-          <article class="card">
-            <h3>Progress ETA, Memory &amp; Next Chapter</h3>
-            <p>Shows live % read and remaining minutes, remembers scroll position per URL for 1-tap resume, and detects Next-Chapter links automatically.</p>
-          </article>
-        </div>
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Why doesn’t Auto Scroll Reader stall on slow speeds?</h3>
+        <p>Standard scripts truncate fractional movement below 1 pixel per frame. Auto Scroll Reader buffers sub-pixel deltas in a 60fps float accumulator and adds smooth ease-in/out velocity curves.</p>
+      </div>
+      <div class="card">
+        <h3>How does the Guitar Chord Transposer work?</h3>
+        <p>Adjust semitones from −6 to +6 in the Prompter tab or Native Studio. Chords shift cleanly (including slash chords like <code>G/B</code> and extensions like <code>Cadd9</code>) while keeping lyric spacing intact.</p>
+      </div>
+      <div class="card">
+        <h3>Does it work across Mac, iPhone, and iPad?</h3>
+        <p>Yes. One-time Universal Purchase unlocks both the Safari Web Extension and the full native SwiftUI Teleprompter Companion App across macOS, iOS, and iPadOS.</p>
       </div>
     </section>
 
-    <section id="companion" class="section alt">
-      <div class="container">
-        <h2>Complete Native SwiftUI Companion App Included</h2>
-        <p class="sub">Buy once ($2.99 Universal Purchase) for Mac, iPhone, and iPad.</p>
-        <ul class="checklist">
-          <li><strong>Hands-Free Teleprompter &amp; Safari Handoff:</strong> Preloaded with Keynote Speech, Guitar Chord Sheet, Pasta Recipe, and Long Story scripts—plus 1-tap <em>Send Page to Teleprompter App</em> directly from Safari, live speed &amp; font size controls, 3-2-1 countdown, tap-to-pause, and Horizontal Mirror Mode.</li>
-          <li><strong>My Scripts &amp; Lyrics:</strong> Create, edit, organize, import <code>.txt</code>/<code>.md</code> files, and export scripts locally on your device.</li>
-          <li><strong>Speed Presets &amp; Site Profiles:</strong> Tune Slow Study, Story Read, Music/Chords, and Fast Skim speeds alongside custom domain profiles.</li>
-          <li><strong>15-Second Reading Pacer Lab:</strong> Measure your exact personal reading pace in WPM and apply the matched px/s speed in one tap.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="privacy" class="section">
-      <div class="container">
-        <h2>100% On-Device Privacy — Data Not Collected</h2>
-        <p class="sub">Zero accounts. Zero cloud servers. Zero analytics. Zero tracking.</p>
-        <ul class="checklist">
-          <li><strong>Strictly Local Storage:</strong> Per-site scroll speeds, presets, and teleprompter scripts stay exclusively on your Apple device.</li>
-          <li><strong>Minimal Safari Permissions:</strong> Uses only local storage and active-tab scripting to glide the page and show the isolated floating control pill.</li>
-          <li><strong>One-Time Universal Purchase:</strong> Full access across Mac, iPhone, and iPad with zero recurring fees and zero ads.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Auto Scroll: Safari Reader</span>
-      <div class="footer-links">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Auto Scroll Reader. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const speedEl = document.getElementById('demoSpeed');
+      const speedLabelEl = document.getElementById('demoSpeedLabel');
+      const wordsEl = document.getElementById('demoWords');
+      const pacerOut = document.getElementById('demoPacerOut');
+      const presetBtns = Array.from(document.querySelectorAll('.preset-pill[data-speed]'));
+
+      function updatePacer() {
+        const px = Math.max(10, Math.min(400, Number(speedEl.value) || 35));
+        const words = Math.max(50, Number(wordsEl.value) || 1500);
+        const wpm = Math.round(px * 8);
+        const totalSec = Math.max(1, Math.round((words / wpm) * 60));
+        const mins = Math.floor(totalSec / 60);
+        const secs = totalSec % 60;
+        const timeStr = mins > 0 ? `${mins}m ${secs}s` : `${secs}s`;
+        speedLabelEl.textContent = `${px} px/s`;
+        pacerOut.innerHTML = `<strong>${px} px/s</strong> ≈ <span class="tone-accent">~${wpm} WPM</span><br />${words.toLocaleString()}-word article finishes in <span class="tone-good">${timeStr}</span> hands-free.`;
+        presetBtns.forEach((b) => b.classList.toggle('active', Number(b.dataset.speed) === px));
+      }
+
+      presetBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          speedEl.value = btn.dataset.speed;
+          updatePacer();
+        });
+      });
+      speedEl.addEventListener('input', updatePacer);
+      wordsEl.addEventListener('input', updatePacer);
+      updatePacer();
+
+      const SHARP = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+      const FLAT = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
+      const UP = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
+      const IDX = { C:0,'B#':0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,Fb:4,'E#':5,F:5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11,Cb:11 };
+      const NON_CHORD = new Set(['Am','As','At','Be','By','Do','Em','Go','In','Is','It','Me','My','No','Of','On','Or','So','To','Up']);
+      const RE = /^([A-G](?:#|b)?)(m(?!aj)|maj|min|dim|aug|sus|add|M)?([0-9]*(?:(?:sus|add|maj|min|dim|aug)[0-9]*|[#b][0-9]+)*)?(?:\/([A-G](?:#|b)?))?$/;
+
+      function shiftNote(note, st) {
+        const i = IDX[note];
+        if (i === undefined || st === 0) return note;
+        const n = ((i + st) % 12 + 12) % 12;
+        if (note.endsWith('b')) return FLAT[n];
+        if (note.endsWith('#')) return SHARP[n];
+        return st < 0 ? FLAT[n] : UP[n];
+      }
+
+      function transposeText(text, st) {
+        if (st === 0) return text;
+        return text.split('\n').map((line) => {
+          const toks = line.trim().split(/\s+/).filter(Boolean);
+          if (!toks.length) return line;
+          let chords = 0, words = 0;
+          for (const t of toks) {
+            const c = t.replace(/^[|(]+|[|),.:;]+$/g, '');
+            if (!c || /^[|/\-–x0-9]+$/i.test(c)) continue;
+            words += 1;
+            const m = c.match(RE);
+            if (m && !(m[3] && /^[a-z]+$/.test(m[3]))) chords += 1;
+          }
+          if (!words || chords / words < 0.7 || (words === 1 && NON_CHORD.has(toks[0]))) return line;
+          return line.replace(/(^|\s)([A-G](?:#|b)?(?:m(?!aj)|maj|min|dim|aug|sus|add|M)?[0-9]*(?:(?:sus|add|maj|min|dim|aug)[0-9]*|[#b][0-9]+)*(?:\/[A-G](?:#|b)?)?)(?=\s|$)/g,
+            (full, sp, sym) => {
+              const m = sym.match(RE);
+              if (!m) return full;
+              const root = shiftNote(m[1], st);
+              const bass = m[4] ? '/' + shiftNote(m[4], st) : '';
+              return sp + root + (m[2] || '') + (m[3] || '') + bass;
+            }
+          );
+        }).join('\n');
+      }
+
+      let semitones = 2;
+      const chordInput = document.getElementById('demoChordInput');
+      const chordOutput = document.getElementById('demoChordOutput');
+      const btnDown = document.getElementById('demoShiftDown');
+      const btnReset = document.getElementById('demoShiftReset');
+      const btnUp = document.getElementById('demoShiftUp');
+
+      function updateChords() {
+        btnReset.textContent = semitones === 0 ? '0 st' : (semitones > 0 ? `+${semitones} st` : `${semitones} st`);
+        chordOutput.textContent = transposeText(chordInput.value, semitones);
+      }
+
+      btnDown.addEventListener('click', () => { semitones = Math.max(-6, semitones - 1); updateChords(); });
+      btnUp.addEventListener('click', () => { semitones = Math.min(6, semitones + 1); updateChords(); });
+      btnReset.addEventListener('click', () => { semitones = 0; updateChords(); });
+      chordInput.addEventListener('input', updateChords);
+      updateChords();
+    })();
+  </script>
 </body>
 </html>

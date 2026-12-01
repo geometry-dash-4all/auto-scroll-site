@@ -1,58 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Auto Scroll: Safari Reader</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Auto Scroll Reader</title>
+  <meta name="description" content="Privacy Policy for Auto Scroll Reader for Safari on macOS, iOS, and iPadOS. Data Not Collected — 100% on-device processing." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/auto-scroll-site/privacy.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Auto Scroll: Safari Reader icon" class="brand-img">
-        <span>Auto Scroll: Safari Reader</span>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Auto Scroll Reader icon" />
+        <span>Auto Scroll Reader</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="./">Home</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html" class="active">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Privacy Policy — Auto Scroll: Safari Reader</h1>
-      <p><strong>Effective Date:</strong> December 1, 2026</p>
+  <main class="prose">
+    <h1>Privacy Policy — Auto Scroll Reader</h1>
+    <p><strong>Effective Date:</strong> December 1, 2026</p>
+    <p><strong>Summary: Data Not Collected.</strong> Auto Scroll Reader does not collect, transmit, sell, rent, or share any personal data, browsing history, webpage contents, scroll speeds, chord keys, scripts, or usage analytics. Every feature runs <strong>100% locally on your Apple device</strong>.</p>
 
-      <h2>Summary: Data Not Collected</h2>
-      <p><strong>Auto Scroll: Safari Reader</strong> does not collect, transmit, sell, rent, or share any personal data, browsing history, webpage contents, scroll speeds, scripts, or usage analytics. Every feature runs <strong>100% locally on your Apple device</strong>.</p>
+    <h2>1. Data We Collect</h2>
+    <p>None. Auto Scroll Reader collects zero personal information, zero browsing history, zero analytics, zero crash telemetry, and zero advertising identifiers. No account or login is required.</p>
 
-      <h2>What Stays Strictly On Your Device</h2>
-      <ul>
-        <li><strong>Per-Site Speeds &amp; Per-URL Scroll Memory:</strong> Preferred scroll speeds, presets, pause/resume timing, per-domain overrides, and saved scroll positions are stored strictly inside Safari’s local extension storage (<code>browser.storage.local</code>).</li>
-        <li><strong>Native Companion Scripts &amp; Pacer Calibration:</strong> Teleprompter scripts, speed presets, domain profiles, and Reading Pacer WPM calibration results remain strictly in your device’s local container (<code>UserDefaults</code>).</li>
-        <li><strong>Local File Import &amp; Export:</strong> Importing or exporting <code>.txt</code> and <code>.md</code> scripts reads and writes only the specific files you choose through Apple’s native system file picker.</li>
-      </ul>
+    <h2>2. On-Device Processing</h2>
+    <p>Sub-pixel scrolling, ease-in/ease-out velocity ramping, chord transposition, horizontal mirroring, and readable text extraction happen exclusively inside Safari and your device's local Apple WebKit/SwiftUI runtime. No URLs or page text ever leave your device.</p>
 
-      <h2>Third-Party Services &amp; Tracking</h2>
-      <p>Auto Scroll: Safari Reader includes zero third-party SDKs, zero analytics trackers, zero advertising networks, and zero remote telemetry connections.</p>
+    <h2>3. Local Storage on Your Device</h2>
+    <ul>
+      <li><strong>Extension Preferences &amp; Per-Site Profiles:</strong> Saved speeds, per-domain profiles, tab-switch pause preferences, and per-URL scroll positions are stored strictly inside Safari's local storage (<code>browser.storage.local</code>).</li>
+      <li><strong>Native Teleprompter Scripts &amp; Pacer Results:</strong> Scripts, presets, and 15-second Pacer calibration results remain strictly in your device's private container (<code>UserDefaults</code>).</li>
+    </ul>
 
-      <h2>Contact</h2>
-      <p>If you have any questions about this Privacy Policy, please reach us via our support tracker:<br>
-      <a href="https://github.com/geometry-dash-4all/auto-scroll-site/issues/new" rel="noopener">Contact Auto Scroll Support on GitHub →</a></p>
-    </div>
+    <h2>4. Minimal Safari Permissions</h2>
+    <p>Auto Scroll Reader requests only <code>storage</code>, <code>activeTab</code>, <code>scripting</code>, <code>nativeMessaging</code>, and <code>contextMenus</code> to scroll the active tab, remember local speeds, and hand off text to your local Companion App when requested.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions about privacy or support? Open a ticket on our support tracker:<br />
+    <a href="https://github.com/geometry-dash-4all/auto-scroll-site/issues/new" rel="noopener">Contact Support on GitHub →</a></p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Auto Scroll: Safari Reader</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="support.html">Support</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Auto Scroll Reader. All rights reserved.</div>
+    </footer>
+  </div>
 </body>
 </html>
